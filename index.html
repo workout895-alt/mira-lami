@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mira_Lami — Оформление бровей и ламинирование ресниц в Астане</title>
+  <meta name="description" content="Студия Mira_Lami в Астане (ул. Бейбитшилик, 49/1, Сарыарка район). Ламинирование ресниц и бровей, архитектура и окрашивание. Ежедневно 09:00–20:00 по предварительной записи.">
+  <meta property="og:title" content="Mira_Lami — Брови и ресницы в Астане">
+  <meta property="og:description" content="Естественный изгиб, ухоженные брови и выразительный взгляд без туши. Ул. Бейбитшилик, 49/1.">
+  <meta property="og:image" content="assets/hero.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fdf9f5;
+      --bg-soft: #f4ebe2;
+      --surface: #ffffff;
+      --surface-tint: #faf3ec;
+      --text: #3b2e2a;
+      --text-muted: #78665f;
+      --accent: #b57f6e;
+      --accent-dark: #966353;
+      --accent-light: #efe0d4;
+      --border: rgba(181, 127, 110, 0.24);
+      --border-strong: rgba(59, 46, 42, 0.16);
+      --shadow-sm: 0 10px 28px rgba(59, 46, 42, 0.06);
+      --shadow-md: 0 22px 52px rgba(59, 46, 42, 0.11);
+      --radius-lg: 28px;
+      --radius-md: 20px;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      color: var(--text);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 10% 10%, rgba(239, 224, 212, 0.65) 0%, transparent 42%),
+        radial-gradient(circle at 90% 18%, rgba(244, 232, 220, 0.70) 0%, transparent 40%),
+        radial-gradient(circle at 80% 82%, rgba(235, 216, 200, 0.40) 0%, transparent 45%);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(253, 249, 245, 0.90);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 74px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--border-strong);
+      box-shadow: 0 4px 12px rgba(59, 46, 42, 0.08);
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 600;
+      font-size: 1.5rem;
+      line-height: 1.1;
+      color: var(--text);
+    }
+    .brand-sub {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    .nav a:hover { color: var(--accent-dark); }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+    }
+    .header-hours {
+      text-align: right;
+      font-size: 0.78rem;
+      line-height: 1.3;
+      color: var(--text-muted);
+    }
+    .header-hours strong {
+      display: block;
+      color: #3f7d58;
+      font-weight: 600;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--text);
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(59, 46, 42, 0.18);
+    }
+    .btn-primary:hover { background: #503f3a; transform: translateY(-1px); }
+    .btn-accent {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(181, 127, 110, 0.28);
+    }
+    .btn-accent:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.88);
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+    .btn-outline:hover {
+      background: #fff;
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+
+    /* Hero */
+    .hero { padding: 52px 0 64px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.06fr 0.94fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      box-shadow: 0 4px 14px rgba(59, 46, 42, 0.04);
+    }
+    .hero-title {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      font-size: clamp(2.4rem, 4.6vw, 3.85rem);
+      line-height: 1.06;
+      margin-bottom: 18px;
+    }
+    .hero-title em {
+      font-style: italic;
+      color: var(--accent-dark);
+    }
+    .hero-desc {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      max-width: 540px;
+      margin-bottom: 26px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+    .hero-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .fact-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+    .fact-chip strong { color: var(--text); font-weight: 600; }
+
+    .hero-card {
+      background: var(--surface);
+      padding: 14px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      max-width: 460px;
+      width: 100%;
+      margin-left: auto;
+    }
+    .hero-card-media {
+      position: relative;
+      aspect-ratio: 1 / 1.05;
+      border-radius: 20px;
+      overflow: hidden;
+      background: var(--bg-soft);
+    }
+    .hero-card-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-glass {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      background: rgba(255, 255, 255, 0.90);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(181, 127, 110, 0.25);
+      border-radius: 16px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 10px 24px rgba(59, 46, 42, 0.10);
+    }
+    .hero-glass-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .hero-glass-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--border-strong);
+      flex-shrink: 0;
+    }
+    .hero-glass-title { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.03em; }
+    .hero-glass-sub { font-size: 0.78rem; color: var(--accent-dark); }
+
+    /* Sections */
+    .section { padding: 64px 0; }
+    .section-head {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 38px;
+    }
+    .section-tag {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: var(--accent-light);
+      color: var(--accent-dark);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.6vw, 2.85rem);
+      font-weight: 600;
+      line-height: 1.12;
+      margin-bottom: 10px;
+    }
+    .section-sub { color: var(--text-muted); font-size: 0.96rem; }
+
+    /* Portfolio */
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .work-card {
+      background: var(--surface);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .work-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .work-media {
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: var(--bg-soft);
+    }
+    .work-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .work-card:hover .work-media img { transform: scale(1.04); }
+    .work-body {
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .work-name { font-weight: 600; font-size: 0.96rem; }
+    .work-tag {
+      font-size: 0.78rem;
+      color: var(--accent-dark);
+      background: var(--surface-tint);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Prices */
+    .price-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .price-tab {
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--text-muted);
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .price-tab.active, .price-tab:hover {
+      background: var(--text);
+      color: #fff;
+      border-color: var(--text);
+    }
+    .price-panel {
+      display: none;
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 12px 26px;
+      box-shadow: var(--shadow-sm);
+    }
+    .price-panel.active { display: block; }
+    .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .price-row:last-child { border-bottom: none; }
+    .price-info h4 { font-size: 1rem; font-weight: 600; margin-bottom: 3px; }
+    .price-info p { font-size: 0.85rem; color: var(--text-muted); }
+    .price-right { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+    .price-val {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--accent-dark);
+      white-space: nowrap;
+    }
+    .price-book {
+      padding: 8px 14px;
+      font-size: 0.8rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-tint);
+      color: var(--text);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .price-book:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .price-note { text-align: center; margin-top: 18px; font-size: 0.85rem; color: var(--text-muted); }
+
+    /* Features */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .feature-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--surface-tint);
+      display: grid;
+      place-items: center;
+      font-size: 1.25rem;
+      margin-bottom: 14px;
+    }
+    .feature-card h3 { font-size: 1.02rem; font-weight: 700; margin-bottom: 6px; }
+    .feature-card p { font-size: 0.88rem; color: var(--text-muted); }
+
+    /* Contacts */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .contact-list { display: grid; gap: 16px; }
+    .contact-item { display: flex; gap: 14px; align-items: flex-start; }
+    .contact-dot {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--surface-tint);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-size: 1.05rem;
+    }
+    .contact-item span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .contact-item strong { font-size: 0.98rem; font-weight: 600; }
+
+    .brand-showcase {
+      background: linear-gradient(145deg, #f8efe6 0%, #ede0d3 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .brand-showcase-logo {
+      width: 168px;
+      height: 168px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid rgba(59, 46, 42, 0.22);
+      box-shadow: 0 14px 34px rgba(59, 46, 42, 0.14);
+    }
+    .brand-showcase h3 {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 2rem;
+      font-weight: 600;
+    }
+    .brand-showcase p { font-size: 0.92rem; color: var(--text-muted); max-width: 340px; }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 92px;
+      background: rgba(255, 255, 255, 0.55);
+    }
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+    .footer-brand { display: flex; align-items: center; gap: 10px; font-weight: 600; color: var(--text); }
+    .footer-brand img { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--border-strong); }
+
+    .mobile-cta {
+      display: none;
+      position: fixed;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      z-index: 45;
+      background: #25d366;
+      color: #fff;
+      padding: 14px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-align: center;
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.35);
+    }
+
+    /* Modal & Lightbox */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(34, 24, 20, 0.56);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-box {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      padding: 28px;
+      width: 100%;
+      max-width: 440px;
+      position: relative;
+      box-shadow: var(--shadow-md);
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface-tint);
+      color: var(--text);
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+    .modal-box h3 { font-family: var(--font-serif); font-size: 1.9rem; margin-bottom: 6px; }
+    .modal-box p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 18px; }
+    .form-field { margin-bottom: 14px; }
+    .form-field label { display: block; font-size: 0.82rem; font-weight: 600; margin-bottom: 6px; }
+    .form-field input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      font-family: var(--font-sans);
+      font-size: 0.94rem;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .lightbox-img {
+      max-width: 92vw;
+      max-height: 86vh;
+      border-radius: 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    @media (max-width: 960px) {
+      .nav, .header-hours { display: none; }
+      .hero-grid, .contact-grid { grid-template-columns: 1fr; }
+      .hero-card { margin: 0 auto; }
+      .works-grid { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; }
+      .features-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .brand-title { font-size: 1.25rem; }
+      .brand-sub { font-size: 0.7rem; }
+      .header .btn-primary { padding: 9px 14px; font-size: 0.82rem; }
+      .hero { padding: 30px 0 46px; }
+      .section { padding: 46px 0; }
+      .features-grid { grid-template-columns: 1fr; }
+      .price-panel { padding: 8px 16px; }
+      .price-row { flex-direction: column; align-items: flex-start; gap: 10px; }
+      .price-right { width: 100%; justify-content: space-between; }
+      .mobile-cta { display: block; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.svg" alt="Логотип Mira_Lami" class="brand-logo">
+        <div>
+          <div class="brand-title">Mira_Lami</div>
+          <div class="brand-sub">Оформление бровей и ресниц • Астана</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#works">Работы</a>
+        <a href="#prices">Прайс-лист</a>
+        <a href="#features">Преимущества</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="header-hours">
+          <strong>По записи ежедневно</strong>
+          09:00 – 20:00
+        </div>
+        <button type="button" class="btn btn-primary" onclick="openBooking('Консультация / запись')">Записаться</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-badge">
+            <span>📍</span>
+            <span>Астана • Сарыарка район, ул. Бейбитшилик, 49/1</span>
+          </div>
+          <h1 class="hero-title">
+            Выразительный взгляд и <em>естественная гармония</em>
+          </h1>
+          <p class="hero-desc">
+            Студия Mira_Lami: бережное ламинирование ресниц и бровей, архитектура и мягкое окрашивание. Подчёркиваем природную красоту без утяжеления и ежедневного макияжа.
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.me/77775084508?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D0%B4%D1%83%D1%80%D1%83." target="_blank" rel="noopener" class="btn btn-accent">Записаться в WhatsApp</a>
+            <a href="https://instagram.com/Mira_Lami" target="_blank" rel="noopener" class="btn btn-outline">Instagram @Mira_Lami ↗</a>
+          </div>
+          <div class="hero-facts">
+            <div class="fact-chip"><span>👁️</span><span>Ламинирование ресниц</span><strong>от 7 000 ₸</strong></div>
+            <div class="fact-chip"><span>✨</span><span>Ламинирование бровей</span><strong>от 6 500 ₸</strong></div>
+            <div class="fact-chip"><span>🕒</span><span>Ежедневно</span><strong>09:00 – 20:00</strong></div>
+            <div class="fact-chip"><span>🚌</span><span>Ост. Медуниверситет</span><strong>1 мин</strong></div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-media">
+            <img src="assets/hero.jpg" alt="Ламинирование ресниц и бровей — Mira_Lami" class="hero-card-img">
+            <div class="hero-glass">
+              <div class="hero-glass-left">
+                <img src="assets/logo.svg" alt="Mira_Lami" class="hero-glass-logo">
+                <div>
+                  <div class="hero-glass-title">MIRA_LAMI</div>
+                  <div class="hero-glass-sub">Брови &amp; Ресницы • По записи</div>
+                </div>
+              </div>
+              <button type="button" class="btn btn-accent" style="padding:9px 15px;font-size:0.82rem;" onclick="openBooking('Комплекс: брови + ресницы')">Запись</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Примеры работ</span>
+          <h2 class="section-title">Эстетика натурального результата</h2>
+          <p class="section-sub">Чистый завиток ресниц и мягкая укладка бровей, которые держатся до 6–8 недель.</p>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-card" onclick="openLightbox('assets/work_1.jpg')">
+            <div class="work-media">
+              <img src="assets/work_1.jpg" alt="Ламинирование ресниц — Mira_Lami">
+            </div>
+            <div class="work-body">
+              <div class="work-name">Ламинирование ресниц + ботокс</div>
+              <span class="work-tag">Ресницы</span>
+            </div>
+          </article>
+
+          <article class="work-card" onclick="openLightbox('assets/work_2.jpg')">
+            <div class="work-media">
+              <img src="assets/work_2.jpg" alt="Ламинирование и архитектура бровей — Mira_Lami">
+            </div>
+            <div class="work-body">
+              <div class="work-name">Долговременная укладка бровей</div>
+              <span class="work-tag">Брови</span>
+            </div>
+          </article>
+
+          <article class="work-card" onclick="openLightbox('assets/work_3.jpg')">
+            <div class="work-media">
+              <img src="assets/work_3.jpg" alt="Комплекс ламинирование бровей и ресниц — Mira_Lami">
+            </div>
+            <div class="work-body">
+              <div class="work-name">Комплекс: брови + ресницы</div>
+              <span class="work-tag">Комплекс</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="prices" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Прайс-лист</span>
+          <h2 class="section-title">Услуги и ориентировочные цены</h2>
+          <p class="section-sub">Выберите направление — ламинирование ресниц, оформление бровей или выгодный комплекс.</p>
+        </div>
+
+        <div class="price-tabs">
+          <button type="button" class="price-tab active" data-tab="lashes">Ресницы</button>
+          <button type="button" class="price-tab" data-tab="brows">Брови</button>
+          <button type="button" class="price-tab" data-tab="combo">Комплексы</button>
+        </div>
+
+        <div class="price-panel active" id="tab-lashes">
+          <div class="price-row">
+            <div class="price-info">
+              <h4>Ламинирование ресниц</h4>
+              <p>Лифтинг от корня, красивый естественный завиток и стойкое окрашивание</p>
+            </div>
+            <div class="price-right">
+              <span class="price-val">7 000 ₸</span>
+              <button type="button" class="price-book" onclick="openBooking('Ламинирование ресниц')">Выбрать</button>
+            </div>
+          </div>
+          <div class="price-row">
+            <div class="price-info">
+              <h4>Ламинирование ресниц + ботокс / уход</h4>
+              <p>Глубокое питание кератином и витаминами для плотности и блеска ресниц</p>
+            </div>
+            <div class="price-right">
+              <span class="price-val">8 500 ₸</span>
+              <button type="button" class="price-book" onclick="openBooking('Ламинирование ресниц + ботокс')">Выбрать</button>
+            </div>
+          </div>
+          <div class="price-row">
+            <div class="price-info">
+              <h4>Окрашивание ресниц (верхние и нижние)</h4>
+              <p>Стойкий глубокий оттенок для выразительного взгляда без туши</p>
+            </div>
+            <div class="price-right">
+              <span class="price-val">2 500 ₸</span>
+              <button type="button" class="price-book" onclick="openBooking('Окрашивание ресниц')">Выбрать</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-panel" id="tab-brows">
+          <div class="price-row">
+            <div class="price-info">
+              <h4>Архитектура и коррекция бровей</h4>
+              <p>Построение формы под черты лица, коррекция воском и пинцетом</p>
+            </div>
+            <div class="price-right">
+              <span class="price-val">3 500 ₸</span>
+              <button type="button" class="price-book" onclick="openBooking('Коррекция бровей')">Выбрать</button>
+            </div>
+          </div>
+          <div class="price-row">
+            <div class="price-info">
+              <h4>Оформление + окрашивание бровей</h4>
+              <p>Подбор идеального оттенка краской или хной + аккуратная коррекция</p>
+            </div>
+            <div class="price-right">
+              <span class="price-val">5 000 ₸</span>
+              <button type="button" class="price-book" onclick="openBooking('Оформление и окрашивание бровей')">Выбрать</button>
+            </div>
+          </div>
+          <div class="price-row">
+            <div class="price-info">
+              <h4>Ламинирование бровей (долговременная укладка)</h4>
+              <p>Мягкая фиксация направления волосков, коррекция и уходовое масло</p>
+            </div>
+            <div class="price-right">
+              <span class="price-val">6 500 ₸</span>
+              <button type="button" class="price-book" onclick="openBooking('Ламинирование бровей')">Выбрать</button>
+            </div>
+          </div>
+          <div class="price-row">
+            <div class="price-info">
+              <h4>Ламинирование бровей + окрашивание</h4>
+              <p>Полный комплекс для послушных, ухоженных и выразительных бровей</p>
+            </div>
+            <div class="price-right">
+              <span class="price-val">8 000 ₸</span>
+              <button type="button" class="price-book" onclick="openBooking('Ламинирование бровей + окрашивание')">Выбрать</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="price-panel" id="tab-combo">
+          <div class="price-row">
+            <div class="price-info">
+              <h4>Комплекс «Ламинирование ресниц + оформление бровей»</h4>
+              <p>Идеальное комбо за один визит со скидкой: ресницы + коррекция и окрашивание бровей</p>
+            </div>
+            <div class="price-right">
+              <span class="price-val">11 500 ₸</span>
+              <button type="button" class="price-book" onclick="openBooking('Комплекс: ламинирование ресниц + оформление бровей')">Выбрать</button>
+            </div>
+          </div>
+          <div class="price-row">
+            <div class="price-info">
+              <h4>Двойное ламинирование «Ресницы + Брови»</h4>
+              <p>Ламинирование ресниц с ботоксом + долговременная укладка и окрашивание бровей</p>
+            </div>
+            <div class="price-right">
+              <span class="price-val">14 500 ₸</span>
+              <button type="button" class="price-book" onclick="openBooking('Двойное ламинирование: ресницы + брови')">Выбрать</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="price-note">* Прайс-лист является ориентировочным — точную стоимость и свободные окошки мастер подскажет при записи в WhatsApp.</p>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Почему выбирают нас</span>
+          <h2 class="section-title">Забота о вашем взгляде</h2>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🌿</div>
+            <h3>Бережные составы</h3>
+            <p>Работаем на сертифицированных составах, которые питают и укрепляют волоски.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">⏱️</div>
+            <h3>Эффект до 8 недель</h3>
+            <p>Естественный завиток и ухоженная форма без ежедневного использования туши.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💳</div>
+            <h3>Любой способ оплаты</h3>
+            <p>Оплата картой, наличными, через банк или по QR-коду (Kaspi QR).</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🅿️</div>
+            <h3>Удобное расположение</h3>
+            <p>1 минута от остановки «Медицинский университет Астана», 14 парковок рядом.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <div>
+            <span class="section-tag">Контакты и адрес</span>
+            <h2 class="section-title" style="margin-bottom:20px;">Ждём вас по записи</h2>
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-dot">📍</div>
+                <div>
+                  <span>Адрес</span>
+                  <strong>г. Астана, Сарыарка район, ул. Бейбитшилик, 49/1</strong>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-dot">🚌</div>
+                <div>
+                  <span>Ориентир</span>
+                  <strong>Остановка «Медицинский университет Астана» (1 мин пешком, 100 м)</strong>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-dot">🕒</div>
+                <div>
+                  <span>График работы</span>
+                  <strong>Ежедневно с 09:00 до 20:00 (по предварительной записи)</strong>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-dot">📞</div>
+                <div>
+                  <span>Телефон и WhatsApp</span>
+                  <strong><a href="tel:+77775084508">+7 (777) 508-45-08</a></strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <a href="https://wa.me/77775084508?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F." target="_blank" rel="noopener" class="btn btn-accent">Написать в WhatsApp</a>
+            <a href="https://2gis.kz/astana/firm/70000001118628436" target="_blank" rel="noopener" class="btn btn-outline">Открыть в 2ГИС ↗</a>
+          </div>
+        </div>
+
+        <div class="brand-showcase">
+          <img src="assets/logo.svg" alt="Логотип Mira_Lami" class="brand-showcase-logo">
+          <h3>Mira_Lami</h3>
+          <p>Ламинирование ресниц и бровей в уютной атмосфере. Подписка и свежие работы — в Instagram.</p>
+          <a href="https://instagram.com/Mira_Lami" target="_blank" rel="noopener" class="btn btn-primary">Профиль в Instagram ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="Mira_Lami">
+        <span>Mira_Lami • Астана</span>
+      </div>
+      <div>ул. Бейбитшилик, 49/1 • Ежедневно 09:00 – 20:00</div>
+      <div><a href="tel:+77775084508">+7 (777) 508-45-08</a></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/77775084508?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F." target="_blank" rel="noopener" class="mobile-cta">Записаться в WhatsApp</a>
+
+  <div class="modal-backdrop" id="bookingModal" onclick="if(event.target===this) closeBooking()">
+    <div class="modal-box">
+      <button type="button" class="modal-close" onclick="closeBooking()" aria-label="Закрыть">✕</button>
+      <h3>Быстрая запись</h3>
+      <p>Укажите имя и услугу — мы сразу откроем чат в WhatsApp с готовым сообщением.</p>
+      <form onsubmit="submitBooking(event)">
+        <div class="form-field">
+          <label for="clientName">Ваше имя</label>
+          <input type="text" id="clientName" placeholder="Например, Динара" required>
+        </div>
+        <div class="form-field">
+          <label for="serviceSelect">Услуга</label>
+          <input type="text" id="serviceSelect" value="Ламинирование ресниц" required>
+        </div>
+        <div class="form-field">
+          <label for="visitTime">Удобное время / дата</label>
+          <input type="text" id="visitTime" placeholder="Например, завтра в 14:00">
+        </div>
+        <button type="submit" class="btn btn-accent" style="width:100%;">Перейти в WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="lightbox" onclick="closeLightbox()">
+    <img src="" alt="Просмотр работы" class="lightbox-img" id="lightboxImg">
+  </div>
+
+  <script>
+    document.querySelectorAll('.price-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.price-tab').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.price-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    function openBooking(service) {
+      document.getElementById('serviceSelect').value = service || 'Ламинирование ресниц';
+      document.getElementById('bookingModal').classList.add('open');
+    }
+    function closeBooking() {
+      document.getElementById('bookingModal').classList.remove('open');
+    }
+    function submitBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const service = document.getElementById('serviceSelect').value.trim();
+      const time = document.getElementById('visitTime').value.trim();
+      let msg = `Здравствуйте! Меня зовут ${name}. Хочу записаться на: ${service}.`;
+      if (time) msg += ` Удобное время: ${time}.`;
+      window.open(`https://wa.me/77775084508?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+      closeBooking();
+    }
+
+    function openLightbox(src) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+  </script>
+</body>
+</html>
